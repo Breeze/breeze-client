@@ -1,11 +1,14 @@
 /** 
  * Append breeze UMD libraries together to make something like the breeze.debug.js from Breeze 1.x
- * Save the file in the breezeTests directory so it can be run with the test suite
+ * Save the file in the breezeTests directory so it can be run with the test suite.
+ * 
+ * Run this from the build-cjs directory after running "npm run build".
  */
 var fs = require("fs-extra");
 
-var sourceDir = 'dist/bundles/';
-var destFile = fs.realpathSync('../breeze.js/test') + '/breeze/breeze.debug.js';
+var sourceDir = '../dist/bundles/';
+// note that ../../breeze.js/test should be symlinked to ../../breeze.server.net/Tests/Test.AspNetCore.EFCore/breezeTests
+var destFile = fs.realpathSync('../../breeze.js/test') + '/breeze/breeze.debug.js';
 fs.ensureFileSync(destFile);
 destFile = fs.realpathSync(destFile);
 

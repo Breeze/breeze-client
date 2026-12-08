@@ -166,7 +166,7 @@ export const breeze = {
   ValidationError: ValidationError,
   ValidationOptions: ValidationOptions,
   Validator: Validator,
-  version: "2.1.5"
+  version: "2.2.3"
 };
 
 // breeze.assertConfig = assertConfig as any;

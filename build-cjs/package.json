@@ -1,6 +1,6 @@
 {
   "name": "breeze-client",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "private": true,
   "description": "Breeze data management for JavaScript clients",
   "repository": "https://github.com/Breeze/breeze-client.git",
@@ -19,9 +19,9 @@
   "scripts": {
     "build": "npm run clean && npm run packagr && rimraf ../dist/spec && npm run downlevel-dts && npm run vercjs && npm pack ../dist && npm run install-to-spec",
     "clean": "rimraf temp && rimraf ../src/*.js* && rimraf ../src/*.d.ts && rimraf ../*.d.ts && rimraf ../dist && rimraf node_modules/breeze-client.js",
-    "install-to-spec": "cd ../spec && npm install ../build-cjs/breeze-client-2.2.2-cjs.tgz",
-    "vercjs": "cd ../dist && npm --no-git-tag-version version 2.2.2-cjs",
-    "publish": "node ../tools/unprivate.js && npm publish --tag cjs ../dist && npm dist-tag add breeze-client@2.2.2-cjs umd",
+    "install-to-spec": "cd ../spec && npm install ../build-cjs/breeze-client-2.2.3-cjs.tgz",
+    "vercjs": "cd ../dist && npm --no-git-tag-version version 2.2.3-cjs",
+    "publish": "node ../tools/unprivate.js && npm publish --tag cjs ../dist && npm dist-tag add breeze-client@2.2.3-cjs umd",
     "downlevel-dts": "node ../node_modules/downlevel-dts/index.js ../dist ../dist",
     "remove-dup-name": "node ../tools/remove-dup-name.js",
     "packagr": "ng-packagr -p ../ng-package.json -c ./tsconfig.lib.json",

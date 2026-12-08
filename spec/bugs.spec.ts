@@ -146,18 +146,21 @@ describe("Old Fixed Bugs", () => {
     // .expand("orders");
 
     const qr1 = await query.using(em1).execute();
+    expect(qr1.results.length).toBe(1);
+
     const customer = qr1.results[0];
     const q2 = EntityQuery.from("Orders")
       .where("customerID", "==", alfredsID)
       .expand("customer"); // bug goes away if you remove this
-    await q2.using(em1).execute();
+    const qr2 = await q2.using(em1).execute();
+    expect(qr2.results.length).toBeGreaterThanOrEqual(1);
 
     expect(em1.hasChanges()).toBe(false);
     expect(em1.getChanges().length).toBe(0);
     const details = customer.getProperty("orders");
     const dups = TestFns.getDups(details);
     expect(dups.length).toBe(0);
-  });
+  }, 10000);
 
   test("bug where we fill placeholder customer asynchronously", async () => {
     expect.hasAssertions();

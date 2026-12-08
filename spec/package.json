@@ -5,12 +5,12 @@
   "description": "Breeze tests",
   "repository": "https://github.com/Breeze/breeze-client.git",
   "dependencies": {
-    "breeze-client": "file:../build-mjs/breeze-client-2.2.2.tgz",
+    "breeze-client": "file:../build-mjs/breeze-client-2.2.3.tgz",
     "node-fetch": "^2.6.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.0",
-    "@types/node": "^18.0.0",
+    "@types/node": "^18.19.130",
     "canonical-path": "^1.0.0",
     "fs-extra": "^9.1.0",
     "jest": "^29.7.0",
