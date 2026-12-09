@@ -3,7 +3,10 @@
   "version": "2.2.3",
   "private": true,
   "description": "Breeze data management for JavaScript clients",
-  "repository": "https://github.com/Breeze/breeze-client.git",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Breeze/breeze-client.git"
+  },
   "devDependencies": {
     "@angular/common": "~9.1.0",
     "@angular/compiler": "~9.1.0",
